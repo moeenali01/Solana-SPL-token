@@ -1,0 +1,38 @@
+{
+  "name": "Black Eyes",
+  "symbol": "Eyes",
+  "description": "Undercode Black Eyes Suspend",
+  "image": "https://gateway.irys.xyz/DQHiFsLpinppgWaAcckSvpnHwxJbVxZjctErU4FcqKNk",
+  "external_url": "https://example.com",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Utility Token"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Standard",
+      "value": "SPL Token"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://gateway.irys.xyz/DQHiFsLpinppgWaAcckSvpnHwxJbVxZjctErU4FcqKNk",
+        "type": "image/jpeg"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "H4LWh42qPAoAFSaxv86CRQjmsc785kd5EVvNcR3fsS2U",
+        "share": 100
+      }
+    ]
+  },
+  "metadataUri": "https://gateway.irys.xyz/7izdKQweEfY2e3WezjRQKdVmGKJQDoqZg1RXaR1671FM",
+  "createdAt": "2025-11-16T15:35:12.056Z"
+}

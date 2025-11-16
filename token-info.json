@@ -1,0 +1,24 @@
+{
+  "mintAddress": "H3WhqYkXEMGnGaGTqgcnVo6ZmN28BCRDwzArmHW8kn7Q",
+  "mintAuthority": "H4LWh42qPAoAFSaxv86CRQjmsc785kd5EVvNcR3fsS2U",
+  "decimals": 9,
+  "createdAt": "2025-11-16T14:52:47.144Z",
+  "metadataAddress": "AjhMQtcqxsLg3jQB3RbB53SjhdpUpgVYM2BrVUf8x9sD",
+  "metadata": {
+    "name": "Black Eyes",
+    "symbol": "Eyes",
+    "uri": "https://gateway.irys.xyz/7izdKQweEfY2e3WezjRQKdVmGKJQDoqZg1RXaR1671FM",
+    "sellerFeeBasisPoints": 0,
+    "creators": null,
+    "collection": null,
+    "uses": null
+  },
+  "tokenAccounts": [
+    {
+      "owner": "H4LWh42qPAoAFSaxv86CRQjmsc785kd5EVvNcR3fsS2U",
+      "address": "45PhGj82mr6qi96syyziZjL4W98QHKeXQRqRfRjhdTWC",
+      "mintedAmount": 1000000,
+      "timestamp": "2025-11-16T15:56:23.656Z"
+    }
+  ]
+}
